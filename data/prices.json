@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T15:46:51.588Z",
+  "updatedAt": "2026-12-07T19:51:40.722Z",
   "targets": {
     "apollon-purifi-1et400a-st": {
       "name": "Apollon Purifi 1ET400A ST Stereo Amplifier",
@@ -17,15 +17,15 @@
           "change": "initial"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 1090,
       "currency": "EUR",
       "availability": "in_stock",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 1090,
       "originalCurrency": "EUR",
       "originalAt": "2026-09-24T11:42:39.254Z",
-      "lastGbp": 909.17
+      "lastGbp": 911.98
     },
     "nord-three-1et6525sa-1et400a-std": {
       "name": "Nord Three 1ET6525SA / 1ET400A STD Stereo Amplifier",
@@ -42,11 +42,11 @@
           "change": "initial"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 1010,
       "currency": "GBP",
       "availability": "in_stock",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "lastGbp": 1010,
       "originalPrice": 1010,
       "originalCurrency": "GBP",
@@ -83,15 +83,15 @@
           "change": "drop"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 1090,
       "currency": "EUR",
       "availability": "in_stock",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 1090,
       "originalCurrency": "EUR",
       "originalAt": "2026-09-24T15:18:00.987Z",
-      "lastGbp": 909.17
+      "lastGbp": 911.98
     },
     "audiophonics-lpa-s450et": {
       "name": "Audiophonics LPA-S450ET Purifi 1ET6525SA 2x450W",
@@ -133,15 +133,15 @@
           "change": "stock"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 1290,
       "currency": "EUR",
       "availability": "preorder",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 1290,
       "originalCurrency": "EUR",
       "originalAt": "2026-09-24T15:18:00.987Z",
-      "lastGbp": 1075.99
+      "lastGbp": 1079.32
     },
     "audiophonics-hpa-s450et": {
       "name": "Audiophonics HPA-S450ET Purifi 1ET6525SA 2x450W",
@@ -183,15 +183,15 @@
           "change": "stock"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 1490,
       "currency": "EUR",
       "availability": "preorder",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 1490,
       "originalCurrency": "EUR",
       "originalAt": "2026-09-24T15:18:00.987Z",
-      "lastGbp": 1242.81
+      "lastGbp": 1246.65
     },
     "vtv-purifi-1et6525sa-stereo": {
       "name": "VTV Stereo Purifi 1ET6525SA Amplifier",
@@ -209,15 +209,15 @@
           "change": "initial"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 1150,
       "currency": "USD",
       "availability": "in_stock",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 1150,
       "originalCurrency": "USD",
       "originalAt": "2026-09-24T15:18:00.987Z",
-      "lastGbp": 888.1
+      "lastGbp": 885.57
     },
     "buckeye-purifi-1et6525sa-2ch": {
       "name": "Buckeye Purifi 1ET6525SA 2-Channel Amplifier",
@@ -235,15 +235,15 @@
           "change": "initial"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 1195,
       "currency": "USD",
       "availability": "unknown",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 1195,
       "originalCurrency": "USD",
       "originalAt": "2026-09-24T15:18:00.987Z",
-      "lastGbp": 922.85
+      "lastGbp": 920.22
     },
     "maroon-m6525-stereo": {
       "name": "Maroon Audio M6525 Purifi 1ET6525SA Stereo Amplifier",
@@ -261,12 +261,12 @@
           "change": "initial"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 1060,
       "currency": "USD",
-      "lastGbp": 818.6,
+      "lastGbp": 816.26,
       "availability": "in_stock",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 1060,
       "originalCurrency": "USD",
       "originalAt": "2026-09-24T15:18:00.987Z"
@@ -287,12 +287,12 @@
           "change": "initial"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 679,
       "currency": "GBP",
       "lastGbp": 679,
       "availability": "in_stock",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 679,
       "originalCurrency": "GBP",
       "originalAt": "2026-09-26T11:32:39.089Z"
@@ -321,12 +321,12 @@
           "change": "drop"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 599,
       "currency": "GBP",
       "lastGbp": 599,
       "availability": "in_stock",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 679,
       "originalCurrency": "GBP",
       "originalAt": "2026-09-26T11:32:39.089Z"
@@ -347,12 +347,12 @@
           "change": "initial"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 679,
       "currency": "GBP",
       "lastGbp": 679,
       "availability": "unknown",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 679,
       "originalCurrency": "GBP",
       "originalAt": "2026-09-26T11:32:39.089Z"
@@ -373,12 +373,12 @@
           "change": "initial"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 679,
       "currency": "GBP",
       "lastGbp": 679,
       "availability": "unknown",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 679,
       "originalCurrency": "GBP",
       "originalAt": "2026-09-26T11:32:39.089Z"
@@ -399,38 +399,38 @@
           "change": "initial"
         }
       ],
-      "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+      "lastCheckedAt": "2026-12-07T19:51:40.722Z",
       "lastPrice": 679,
       "currency": "GBP",
       "lastGbp": 679,
       "availability": "in_stock",
-      "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+      "lastSuccessAt": "2026-12-07T19:51:40.722Z",
       "originalPrice": 679,
       "originalCurrency": "GBP",
       "originalAt": "2026-09-26T11:32:39.089Z"
     }
   },
   "fx": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "perGbp": {
-      "EUR": 1.1989,
-      "USD": 1.2949
+      "EUR": 1.1952,
+      "USD": 1.2986
     }
   },
   "exdemo": {
     "pages": {
       "homeavdirect-clearance-svs": {
-        "consecutiveFailures": 24,
+        "consecutiveFailures": 25,
         "failureAlerted": true,
-        "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+        "lastCheckedAt": "2026-12-07T19:51:40.722Z",
         "lastSuccessAt": "2026-11-10T15:02:51.452Z",
         "lastItemCount": 0,
         "lastError": "No listings and no \"no products\" message: the page layout may have changed"
       },
       "homeavdirect-exdemo-svs": {
-        "consecutiveFailures": 24,
+        "consecutiveFailures": 25,
         "failureAlerted": true,
-        "lastCheckedAt": "2026-12-06T15:46:51.588Z",
+        "lastCheckedAt": "2026-12-07T19:51:40.722Z",
         "lastSuccessAt": "2026-11-10T15:02:51.452Z",
         "lastItemCount": 0,
         "lastError": "No listings and no \"no products\" message: the page layout may have changed"
@@ -438,8 +438,8 @@
       "nintronics-bargains-svs": {
         "consecutiveFailures": 0,
         "failureAlerted": false,
-        "lastCheckedAt": "2026-12-06T15:46:51.588Z",
-        "lastSuccessAt": "2026-12-06T15:46:51.588Z",
+        "lastCheckedAt": "2026-12-07T19:51:40.722Z",
+        "lastSuccessAt": "2026-12-07T19:51:40.722Z",
         "lastItemCount": 0
       }
     },
