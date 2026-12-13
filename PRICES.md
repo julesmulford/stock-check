@@ -1,6 +1,6 @@
 # Current prices
 
-Updated 12 Dec 2026, 22:24 (UK time). Each section is sorted cheapest first, including UK VAT.
+Updated 13 Dec 2026, 21:52 (UK time). Each section is sorted cheapest first, including UK VAT.
 
 ## Purifi stereo amplifiers
 
